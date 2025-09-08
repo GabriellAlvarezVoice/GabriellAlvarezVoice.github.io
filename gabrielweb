@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gabriel Alvarez - Official Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #111;
+      color: #f5f5f5;
+      text-align: center;
+    }
+    header {
+      background: linear-gradient(135deg, #ff004c, #ff7700);
+      padding: 3rem 1rem;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin: 0;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin: 0.5rem 0 0;
+    }
+    section {
+      padding: 3rem 1rem;
+      max-width: 800px;
+      margin: auto;
+    }
+    .music-player {
+      margin: 2rem 0;
+    }
+    audio {
+      width: 100%;
+      margin-top: 1rem;
+    }
+    footer {
+      background: #222;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+    a {
+      color: #ff7700;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Gabriel Alvarez</h1>
+    <p>Venezuelan-Latin Indie-Pop Singer-Songwriter</p>
+  </header>
+
+  <section>
+    <h2>About</h2>
+    <p>
+      Gabriel Alvarez is a Venezuelan-Latin singer-songwriter who blends indie-pop with heartfelt lyrics about love, growth, and hope. In 2024, he made history as the first Venezuelan to perform on <em>The Voice of Germany</em>, going viral for his powerful performance. Now in 2025, he’s creating new music to inspire the world.
+    </p>
+  </section>
+
+  <section>
+    <h2>Music</h2>
+    <p>Listen to my latest track:</p>
+    <div class="music-player">
+      <audio controls>
+        <source src="song.mp3" type="audio/mpeg" />
+        Your browser does not support the audio element.
+      </audio>
+    </div>
+    <p><em>Replace <code>song.mp3</code> with your own file!</em></p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>
+      Follow me on
+      <a href="https://instagram.com/" target="_blank">Instagram</a>,
+      <a href="https://youtube.com/" target="_blank">YouTube</a>, and
+      <a href="mailto:yourmail@example.com">Email</a>.
+    </p>
+  </section>
+
+  <footer>
+    © 2025 Gabriel Alvarez. All rights reserved.
+  </footer>
+</body>
+</html>
